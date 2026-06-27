@@ -22,4 +22,4 @@ python pro_14.py
 Website Title and H2 Headings print in terminal
 
 ## 👤 Author
-Your Name Here
+Your droop kumar
